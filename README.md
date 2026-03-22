@@ -119,6 +119,15 @@ shared/           → Shared types and constants
 infra/            → Docker and deployment configs
 ```
 
+## Slash Commands
+
+Two slash commands are available inside Claude Code to help you during development:
+
+| Command | What it does |
+|---------|-------------|
+| `/feedback <description>` | Log a bug report or feature request. Automatically assigns a tracking number, categorizes the issue, and appends it to `.workflow/feedback-log.md` so the agents pick it up in the next sprint. |
+| `/ops` | Activate the Orchestrator Ops Agent. Use this when a sprint phase fails, the orchestrator gets stuck, or something goes wrong with the automated pipeline. It diagnoses and resolves issues with the runner. |
+
 ## Learn More
 
 - `CLAUDE.md` — Full framework documentation and agent reference
