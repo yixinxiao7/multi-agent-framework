@@ -66,12 +66,12 @@ Agents do NOT talk to each other directly. All coordination happens through file
 
 ## Git Credentials & Commit Permissions
 
-All git commits in this workspace must be made under the following credentials:
+All git commits in this workspace use the credentials from `git config`. Ensure your name and email are set before running the orchestrator:
 
-- **Name:** Yixin Xiao
-- **Email:** yixinxiao7@gmail.com
-
-These are configured globally via `git config --global`. Do not override them.
+```bash
+git config user.name "Your Name"
+git config user.email "your@email.com"
+```
 
 ### Commit Permissions
 
